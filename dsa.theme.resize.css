@@ -1,0 +1,174 @@
+/* CSS per la gestione dei bottoni */
+
+
+/* BOTTONE */
+  
+ 
+ .editButton 
+ {
+ 	position:relative;
+ 	top: 0px;
+ 	left:0px;
+ }
+  
+
+.bluButton  {
+	    width: 180px;
+        height: 40px;    
+	    background: #6495ED url('../Images/calendario.png') no-repeat left;    
+	    text-align: right;
+	    font-style:normal;
+	    font-variant: normal;
+	    font-weight: normal;
+	    font-size: 12px;
+	    font-family: Verdana, Tahoma; 
+	    padding: 10px;
+	    border: 1px solid darkblue;
+        color:  blue;
+}
+
+.BluLabel{  
+        color: blue; 
+	    font-style:normal;
+	    font-variant: normal;
+	    font-weight: normal;
+	    font-size: 12px;
+	    font-family: Verdana, Tahoma; 
+	    text-decoration:none; 
+	    text-align: center;
+	    width: 200px;
+	    height: 20px; 
+ 	    background: url('../Images/bookcase_48x48.png') no-repeat;
+}
+
+.PhoneButton  {
+	    width: 180px;
+        height: 40px;    
+	    background: #6495ED url('../Images/ico_tel.png') no-repeat left;    
+	    text-align: right;
+	    font-style:normal;
+	    font-variant: normal;
+	    font-weight: normal;
+	    font-size: 12px;
+	    font-family: Verdana, Tahoma; 
+	    padding: 10px;
+	    border: 1px solid darkblue;
+        color:  blue;
+}
+
+#buttonCancella 
+{
+     background: url('../Images/trash1.jpg') no-repeat;
+} 
+
+.emailButton 
+{       
+    width: 180px;
+    height: 40px;    
+    background: url('../Images/forward-email.png') no-repeat; 
+    text-align: right;
+    font-style:normal;
+    font-variant: normal;
+    font-weight: normal;
+    font-size: 12px;
+    font-family: Verdana, Tahoma; 
+    padding: 10px ;
+    border: 1px solid darkblue;
+    background-color: #6495ED;
+    color: darkblue;
+}
+ 
+ul.scelta a {
+	list-style-type:none;
+	font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 12px;
+	font-family: Verdana, Tahoma; 
+ 	text-decoration:none; 
+ 	background: url('')
+}
+ 
+ul.scelta a:hover {
+    color: blue;
+    background-color: #6495ED; 
+}
+ 
+ul.scelta {
+ 	list-style-type:none;  
+ }
+ 
+ .download{
+ 	width: 120px;
+    height: 30px;    
+    border: 1px solid darkblue;
+    color: blue;
+    background-color: #6495ED;
+    padding: 5px 5px 5px 5px;      
+ }
+ 
+ 
+ .blackButton{
+ 	width: 200px;
+    height: 50px;   
+    border: 1px solid darkblue;
+    background-color: #6495ED;
+    padding: 5px 5px 5px 5px;
+    color:  blue;
+    font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 12px;
+	font-family: Verdana, Tahoma; 
+	text-decoration:none;  
+ }
+  
+  .puntina 
+  {
+      background-color: transparent;
+ 	  width : 20px;
+      height: 20px;
+  }
+  
+  .adminButton  
+  {
+ 	    width: 100px;
+        height: 20px;     
+ 	    text-align: center;
+ 	    font-style:normal;
+ 	    font-variant: normal;
+ 	    font-weight: normal;
+ 	    font-size: 12px;
+ 	    font-family: Verdana, Tahoma; 
+ 	    border: 1px solid darkblue;
+        background-color: #6495ED;
+ 	    color: blue;
+}
+ 
+ .loginButton  
+ {
+ 	    width: 70px;
+        height: 20px;     
+ 	    text-align: center;
+ 	    font-style:normal;
+ 	    font-variant: normal;
+ 	    font-weight: normal;
+ 	    font-size: 12px;
+ 	    font-family: Verdana, Tahoma; 
+ 	    border: 1px solid blue; 
+ 	    color: blue;
+}
+
+.newLabel 
+{
+        width: 100%;
+  	    height: 20px;  
+        color: blue;
+  	    font-style:normal;
+  	    font-variant: normal;
+  	    font-weight: normal;
+  	    font-size: 12px;
+  	    font-family: Verdana, Tahoma; 
+  	    text-decoration:none;  
+  	    text-align: right;
+}

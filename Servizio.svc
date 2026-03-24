@@ -1,0 +1,69 @@
+﻿' NOTA: è possibile utilizzare il comando "Rinomina" del menu di scelta rapida per modificare il nome di interfaccia "IServizio" nel codice e nel file di configurazione contemporaneamente.
+<ServiceContract()>
+Public Interface IServizio
+
+    <OperationContract()>
+    <WebInvoke(Method:="GET",
+            ResponseFormat:=WebMessageFormat.Json,
+            BodyStyle:=WebMessageBodyStyle.WrappedRequest
+            )>
+    Function Ping() As Boolean
+
+    <OperationContract()>
+        <WebInvoke(Method:="POST",
+                ResponseFormat:=WebMessageFormat.Json,
+                BodyStyle:=WebMessageBodyStyle.WrappedRequest
+                )>
+    Function salvaDIV(ByVal id As String, ByVal testo As String) As Boolean
+
+    <OperationContract()>
+    <WebInvoke(Method:="GET",
+            ResponseFormat:=WebMessageFormat.Json,
+            BodyStyle:=WebMessageBodyStyle.WrappedRequest
+            )>
+    Function loadDIV(ByVal id As String) As String
+
+    <OperationContract()>
+ <WebInvoke(Method:="GET",
+         ResponseFormat:=WebMessageFormat.Json,
+         BodyStyle:=WebMessageBodyStyle.WrappedRequest
+         )>
+    Function getLastDIV(ByVal id As String) As String
+
+    <OperationContract()>
+<WebInvoke(Method:="GET",
+     ResponseFormat:=WebMessageFormat.Json,
+     BodyStyle:=WebMessageBodyStyle.WrappedRequest
+     )>
+    Function getLastLocandina() As String
+
+    <OperationContract()>
+<WebInvoke(Method:="GET",
+ ResponseFormat:=WebMessageFormat.Json,
+ BodyStyle:=WebMessageBodyStyle.WrappedRequest
+ )>
+    Function getLastLocandinaPdf() As String
+
+    <OperationContract()>
+<WebInvoke(Method:="GET",
+ ResponseFormat:=WebMessageFormat.Json,
+ BodyStyle:=WebMessageBodyStyle.WrappedRequest
+ )>
+    Function getLastBacheca() As String
+
+    <OperationContract()>
+<WebInvoke(Method:="GET",
+ResponseFormat:=WebMessageFormat.Json,
+BodyStyle:=WebMessageBodyStyle.WrappedRequest
+)>
+    Function getLastBachecaPdf() As String
+
+    <OperationContract()>
+ <WebInvoke(Method:="GET",
+         ResponseFormat:=WebMessageFormat.Json,
+         BodyStyle:=WebMessageBodyStyle.WrappedRequest
+         )>
+    Function login(ByVal user As String, ByVal pwd As String) As Boolean
+
+
+End Interface

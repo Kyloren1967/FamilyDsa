@@ -1,0 +1,512 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{4B0B48C2-19AF-433C-B519-58CD6BC75E64}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>ReteGenitoriDSA.WebSite</RootNamespace>
+    <AssemblyName>ReteGenitoriDSA.WebSite</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <MyType>Custom</MyType>
+    <UseIISExpress>false</UseIISExpress>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>ReteGenitoriDSA.WebSite.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>ReteGenitoriDSA.WebSite.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Collections.Specialized" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Text" />
+    <Import Include="System.Text.RegularExpressions" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.Caching" />
+    <Import Include="System.Web.SessionState" />
+    <Import Include="System.Web.Security" />
+    <Import Include="System.Web.Profile" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.WebControls" />
+    <Import Include="System.Web.UI.WebControls.WebParts" />
+    <Import Include="System.Web.UI.HtmlControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Contenuti\Articoli.htm" />
+    <Content Include="Contenuti\ChiSiamo.htm" />
+    <Content Include="Contenuti\ComeCollaborare.htm" />
+    <Content Include="Contenuti\ComeNasceIdea.htm" />
+    <Content Include="Contenuti\Benvenuto.htm" />
+    <Content Include="Contenuti\DomandeFrequenti.htm" />
+    <Content Include="Contenuti\News.htm" />
+    <Content Include="Contenuti\LinkAmici.htm" />
+    <Content Include="Contenuti\CosaDsa.htm" />
+    <Content Include="Contenuti\Login.htm" />
+    <Content Include="Contenuti\MaterialeDaScaricare.htm" />
+    <Content Include="Contenuti\Obiettivi.htm" />
+    <Content Include="Contenuti\PaginaAdmin.htm" />
+    <Content Include="Contenuti\RimaniAggiornato.htm" />
+    <Content Include="Contenuti\Translator.htm" />
+    <Content Include="EditBacheca.aspx" />
+    <Content Include="EditIncontri.aspx" />
+    <Content Include="EditLocandina.aspx" />
+    <Content Include="EditPhone.aspx" />
+    <Content Include="Explorer.aspx" />
+    <Content Include="Images\88x31.png" />
+    <Content Include="Images\ajax-loader.gif" />
+    <Content Include="Images\ajax-loader2.gif" />
+    <Content Include="Images\bluPencil.jpg" />
+    <Content Include="Images\bookcase_48x48.png" />
+    <Content Include="Images\buttons\CosmicGelDd3.gif" />
+    <Content Include="Images\buttons\CosmicGelDd4.gif" />
+    <Content Include="Images\buttons\CosmicGelDd5.gif" />
+    <Content Include="Images\buttons\CosmicGelLe4.gif" />
+    <Content Include="Images\buttons\CosmicGelLk4.gif" />
+    <Content Include="Images\buttons\HubloMedDa6.gif" />
+    <Content Include="Images\buttons\HubloMedDd6.gif" />
+    <Content Include="Images\buttons\HubloMedDf6.gif" />
+    <Content Include="Images\buttons\HubloMedDg6.gif" />
+    <Content Include="Images\buttons\HubloMedLa0.gif" />
+    <Content Include="Images\buttons\HubloMedLc0.gif" />
+    <Content Include="Images\buttons\HubloMedLc6.gif" />
+    <Content Include="Images\buttons\HubloMedLg0.gif" />
+    <Content Include="Images\buttons\HubloMedLg3.gif" />
+    <Content Include="Images\buttons\MechanoDc7.gif" />
+    <Content Include="Images\buttons\MechanoDf7.gif" />
+    <Content Include="Images\buttons\MechanoDf8.gif" />
+    <Content Include="Images\buttons\MechanoDh7.gif" />
+    <Content Include="Images\buttons\MechanoLa6.gif" />
+    <Content Include="Images\buttons\MechanoLa7.gif" />
+    <Content Include="Images\buttons\MechanoLa8.gif" />
+    <Content Include="Images\buttons\MechanoLb7.gif" />
+    <Content Include="Images\buttons\MechanoLf6.gif" />
+    <Content Include="Images\buttons\MechanoLi6.gif" />
+    <Content Include="Images\buttons\MechanoLi7.gif" />
+    <Content Include="Images\buttons\MechanoLj7.gif" />
+    <Content Include="Images\buttons\seahorse-preferences.png" />
+    <Content Include="Images\buttons\Testo.ico" />
+    <Content Include="Images\buttons\Zoom-In-icon.png" />
+    <Content Include="Images\buttons\Zoom-Out-icon.png" />
+    <Content Include="Images\calendario.png" />
+    <Content Include="Images\forward-email.png" />
+    <Content Include="Images\freccia.png" />
+    <Content Include="Images\hourglass2.gif" />
+    <Content Include="Images\iconaArticolo.jpg" />
+    <Content Include="Images\ico_tel.png" />
+    <Content Include="Images\LogoReteGenitoriDSA.png" />
+    <Content Include="Images\New1.jpg" />
+    <Content Include="Images\Locandina.bmp" />
+    <Content Include="Images\Login\bg-btn-blue.png" />
+    <Content Include="Images\Login\front-bg.gif" />
+    <Content Include="Images\Login\signin-nav-bg-hover-ie.png" />
+    <Content Include="Images\Login\signin-nav-bg-ie.png" />
+    <Content Include="Images\Login\tipsy-east.gif" />
+    <Content Include="Images\Login\tipsy-north.gif" />
+    <Content Include="Images\Login\tipsy-south.gif" />
+    <Content Include="Images\Login\tipsy-west.gif" />
+    <Content Include="Images\Login\toggle_down_light.png" />
+    <Content Include="Images\Login\toggle_up_dark.png" />
+    <Content Include="Images\MarbleDo5.gif" />
+    <Content Include="Images\pencil.png" />
+    <Content Include="Images\puntinaAzzurra.jpg" />
+    <Content Include="Images\Resize\ui-icons_222222_256x240.png" />
+    <Content Include="Images\Resize\ui-icons_2e83ff_256x240.png" />
+    <Content Include="Images\Resize\ui-icons_454545_256x240.png" />
+    <Content Include="Images\Resize\ui-icons_888888_256x240.png" />
+    <Content Include="Images\Resize\ui-icons_cd0a0a_256x240.png" />
+    <Content Include="Images\star_bianca.png" />
+    <Content Include="Images\stock_keyring.png" />
+    <Content Include="Images\TitoloRete.png" />
+    <Content Include="Images\trash1.jpg" />
+    <Content Include="Images\trilli.jpg" />
+    <Content Include="Main.html" />
+    <Content Include="Script\build-config.js" />
+    <Content Include="Script\config.js" />
+    <Content Include="Script\contents.css" />
+    <Content Include="Script\Dsa\chiSiamo.js" />
+    <Content Include="Script\Dsa\comeCollaborare.js" />
+    <Content Include="Script\Dsa\comeNasceIdea.js" />
+    <Content Include="Script\Dsa\benvenuto.js" />
+    <Content Include="Script\Dsa\visualizzaDomandeFrequenti.js" />
+    <Content Include="Script\Dsa\visualizzaNews.js" />
+    <Content Include="Script\Dsa\linkAmici.js" />
+    <Content Include="Script\Dsa\cosaDsa.js" />
+    <Content Include="Script\Dsa\init.js" />
+    <Content Include="Script\ckeditor.js" />
+    <Content Include="Script\Jquery\jquery-1.4.1-vsdoc.js" />
+    <Content Include="Script\Jquery\jquery-1.4.1.js" />
+    <Content Include="Script\Jquery\jquery-1.4.1.min.js" />
+    <Content Include="Script\Jquery\jquery-1.7.1.min.js" />
+    <Content Include="Script\Jquery\jquery-ui-1.8.18.custom.min.js" />
+    <Content Include="Script\Jquery\json.js" />
+    <Content Include="Script\Dsa\login.js" />
+    <Content Include="Script\Dsa\materialeDaScaricare.js" />
+    <Content Include="Script\Dsa\obiettivi.js" />
+    <Content Include="Script\lang\af.js" />
+    <Content Include="Script\lang\ar.js" />
+    <Content Include="Script\lang\bg.js" />
+    <Content Include="Script\lang\bn.js" />
+    <Content Include="Script\lang\bs.js" />
+    <Content Include="Script\lang\ca.js" />
+    <Content Include="Script\lang\cs.js" />
+    <Content Include="Script\lang\cy.js" />
+    <Content Include="Script\lang\da.js" />
+    <Content Include="Script\lang\de.js" />
+    <Content Include="Script\lang\el.js" />
+    <Content Include="Script\lang\en-au.js" />
+    <Content Include="Script\lang\en-ca.js" />
+    <Content Include="Script\lang\en-gb.js" />
+    <Content Include="Script\lang\en.js" />
+    <Content Include="Script\lang\eo.js" />
+    <Content Include="Script\lang\es.js" />
+    <Content Include="Script\lang\et.js" />
+    <Content Include="Script\lang\eu.js" />
+    <Content Include="Script\lang\fa.js" />
+    <Content Include="Script\lang\fi.js" />
+    <Content Include="Script\lang\fo.js" />
+    <Content Include="Script\lang\fr-ca.js" />
+    <Content Include="Script\lang\fr.js" />
+    <Content Include="Script\lang\gl.js" />
+    <Content Include="Script\lang\gu.js" />
+    <Content Include="Script\lang\he.js" />
+    <Content Include="Script\lang\hi.js" />
+    <Content Include="Script\lang\hr.js" />
+    <Content Include="Script\lang\hu.js" />
+    <Content Include="Script\lang\is.js" />
+    <Content Include="Script\lang\it.js" />
+    <Content Include="Script\lang\ja.js" />
+    <Content Include="Script\lang\ka.js" />
+    <Content Include="Script\lang\km.js" />
+    <Content Include="Script\lang\ko.js" />
+    <Content Include="Script\lang\ku.js" />
+    <Content Include="Script\lang\lt.js" />
+    <Content Include="Script\lang\lv.js" />
+    <Content Include="Script\lang\mk.js" />
+    <Content Include="Script\lang\mn.js" />
+    <Content Include="Script\lang\ms.js" />
+    <Content Include="Script\lang\nb.js" />
+    <Content Include="Script\lang\nl.js" />
+    <Content Include="Script\lang\no.js" />
+    <Content Include="Script\lang\pl.js" />
+    <Content Include="Script\lang\pt-br.js" />
+    <Content Include="Script\lang\pt.js" />
+    <Content Include="Script\lang\ro.js" />
+    <Content Include="Script\lang\ru.js" />
+    <Content Include="Script\lang\sk.js" />
+    <Content Include="Script\lang\sl.js" />
+    <Content Include="Script\lang\sr-latn.js" />
+    <Content Include="Script\lang\sr.js" />
+    <Content Include="Script\lang\sv.js" />
+    <Content Include="Script\lang\th.js" />
+    <Content Include="Script\lang\tr.js" />
+    <Content Include="Script\lang\ug.js" />
+    <Content Include="Script\lang\uk.js" />
+    <Content Include="Script\lang\vi.js" />
+    <Content Include="Script\lang\zh-cn.js" />
+    <Content Include="Script\lang\zh.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\a11yhelp.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\ar.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\bg.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\ca.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\cs.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\cy.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\da.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\de.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\el.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\en.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\eo.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\es.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\et.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\fa.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\fi.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\fr.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\gu.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\he.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\hi.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\hr.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\hu.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\it.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\ja.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\ku.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\lt.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\lv.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\mk.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\mn.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\nb.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\nl.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\no.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\pl.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\pt-br.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\pt.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\ro.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\ru.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\sk.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\sl.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\sv.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\tr.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\ug.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\uk.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\vi.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\zh-cn.js" />
+    <Content Include="Script\plugins\a11yhelp\dialogs\lang\_translationstatus.txt" />
+    <Content Include="Script\plugins\about\dialogs\about.js" />
+    <Content Include="Script\plugins\about\dialogs\logo_ckeditor.png" />
+    <Content Include="Script\plugins\clipboard\dialogs\paste.js" />
+    <Content Include="Script\plugins\dialog\dialogDefinition.js" />
+    <Content Include="Script\plugins\fakeobjects\images\spacer.gif" />
+    <Content Include="Script\plugins\icons.png" />
+    <Content Include="Script\plugins\image\dialogs\image.js" />
+    <Content Include="Script\plugins\image\images\noimage.png" />
+    <Content Include="Script\plugins\link\dialogs\anchor.js" />
+    <Content Include="Script\plugins\link\dialogs\link.js" />
+    <Content Include="Script\plugins\link\images\anchor.png" />
+    <Content Include="Script\plugins\magicline\images\icon.png" />
+    <Content Include="Script\plugins\pastefromword\filter\default.js" />
+    <Content Include="Script\plugins\scayt\dialogs\options.js" />
+    <Content Include="Script\plugins\scayt\dialogs\toolbar.css" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\ca.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\cs.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\cy.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\de.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\el.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\en.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\eo.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\et.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\fa.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\fi.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\fr.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\he.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\hr.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\it.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\ku.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\lv.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\nb.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\nl.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\no.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\pt-br.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\sk.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\sv.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\tr.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\ug.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\zh-cn.js" />
+    <Content Include="Script\plugins\specialchar\dialogs\lang\_translationstatus.txt" />
+    <Content Include="Script\plugins\specialchar\dialogs\specialchar.js" />
+    <Content Include="Script\plugins\tabletools\dialogs\tableCell.js" />
+    <Content Include="Script\plugins\table\dialogs\table.js" />
+    <Content Include="Script\plugins\wsc\dialogs\ciframe.html" />
+    <Content Include="Script\plugins\wsc\dialogs\tmpFrameset.html" />
+    <Content Include="Script\plugins\wsc\dialogs\wsc.css" />
+    <Content Include="Script\plugins\wsc\dialogs\wsc.js" />
+    <Content Include="Script\resize.js" />
+    <Content Include="Script\Dsa\rimaniAggiornato.js" />
+    <Content Include="Script\Dsa\visualizzaArticoli.js" />
+    <Content Include="Script\skins\moono\dialog.css" />
+    <Content Include="Script\skins\moono\dialog_ie.css" />
+    <Content Include="Script\skins\moono\dialog_ie7.css" />
+    <Content Include="Script\skins\moono\dialog_ie8.css" />
+    <Content Include="Script\skins\moono\dialog_iequirks.css" />
+    <Content Include="Script\skins\moono\dialog_opera.css" />
+    <Content Include="Script\skins\moono\editor.css" />
+    <Content Include="Script\skins\moono\editor_gecko.css" />
+    <Content Include="Script\skins\moono\editor_ie.css" />
+    <Content Include="Script\skins\moono\editor_ie7.css" />
+    <Content Include="Script\skins\moono\editor_ie8.css" />
+    <Content Include="Script\skins\moono\editor_iequirks.css" />
+    <Content Include="Script\skins\moono\icons.png" />
+    <Content Include="Script\skins\moono\images\arrow.png" />
+    <Content Include="Script\skins\moono\images\close.png" />
+    <Content Include="Script\skins\moono\images\mini.png" />
+    <Content Include="Script\styles.js" />
+    <Content Include="Stili\sample.css" />
+    <Content Include="Stili\dsa.admin.css" />
+    <Content Include="Stili\dsa.theme.buttons.css" />
+    <Content Include="Stili\dsa.login.css" />
+    <Content Include="Stili\dsa.pagination.css" />
+    <Content Include="Stili\dsa.theme.resize.css" />
+    <Content Include="Stili\dsa.theme.standard.css" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="EditBacheca.aspx.designer.vb">
+      <DependentUpon>EditBacheca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditBacheca.aspx.vb">
+      <DependentUpon>EditBacheca.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="EditIncontri.aspx.designer.vb">
+      <DependentUpon>EditIncontri.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditIncontri.aspx.vb">
+      <DependentUpon>EditIncontri.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="EditLocandina.aspx.designer.vb">
+      <DependentUpon>EditLocandina.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditLocandina.aspx.vb">
+      <DependentUpon>EditLocandina.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="EditPhone.aspx.designer.vb">
+      <DependentUpon>EditPhone.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditPhone.aspx.vb">
+      <DependentUpon>EditPhone.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Explorer.aspx.designer.vb">
+      <DependentUpon>Explorer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Explorer.aspx.vb">
+      <DependentUpon>Explorer.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\MyExtensions\MyWebExtension.vb">
+      <VBMyExtensionTemplateID>Microsoft.VisualBasic.Web.MyExtension</VBMyExtensionTemplateID>
+      <VBMyExtensionTemplateVersion>1.0.0.0</VBMyExtensionTemplateVersion>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Script\CHANGES.md" />
+    <None Include="Script\LICENSE.md" />
+    <None Include="Script\plugins\scayt\LICENSE.md" />
+    <None Include="Script\plugins\scayt\README.md" />
+    <None Include="Script\plugins\wsc\LICENSE.md" />
+    <None Include="Script\plugins\wsc\README.md" />
+    <None Include="Script\README.md" />
+    <None Include="Script\skins\moono\readme.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Documenti\HomePage\Bacheca\" />
+    <Folder Include="Documenti\HomePage\locandine\" />
+    <Folder Include="Images\Bacheca\" />
+    <Folder Include="Images\Locandine\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>50000</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

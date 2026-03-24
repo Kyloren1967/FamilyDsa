@@ -1,0 +1,39 @@
+ul#pagination {
+    font:12px Arial,sans-serif;
+    margin: 1em 0;
+    padding: 0;
+    list-style: none;
+    text-align: center
+}
+ 
+ul#pagination li {
+    display: inline;
+    margin-right: 0.5em
+    
+}
+ 
+ul#pagination a {
+    text-decoration: none;
+    border: 1px solid #1258CC;
+    padding: 0 3px;
+    background: #3C86FF;
+    color: #FFF
+}
+ 
+ul#pagination a:visited {
+    background: #EEE;
+    color: #003EA5;
+    border-color: #89B5FF
+}
+ 
+ul#pagination a:hover {
+    background: #FFF;
+    color: #003EA5
+}
+ 
+ul#pagination li#currentpage a{
+    border: 0px;
+    background: #FFF;
+    color: #000;
+    cursor: default
+}

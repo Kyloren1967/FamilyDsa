@@ -1,0 +1,25 @@
+body {
+	margin-top: 5px;
+	margin-right: 10px;
+	margin-bottom: 5px;
+	margin-left: 10px; 
+}
+
+.sfondoPagina {
+	background: #CCCCFF;
+	width:  100%;
+	heigh:  100%;
+
+}
+
+.testata {
+	border: 1px solid #1258CC;
+    	background: #257EB7;
+    	color: #FFF;
+}
+
+
+#prova{
+	overfow: auto;
+	height:580px;
+}

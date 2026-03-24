@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+<title>DSA - Rete Genitori</title>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1"/>
+
+
+<script type="text/javascript" src="Script/Jquery/jquery-1.7.1.min.js"></script>
+<script type="text/javascript" src="Script/Jquery/jquery-ui-1.8.18.custom.min.js"></script>
+<script type="text/javascript" src="Script/Jquery/json.js"></script>
+<script type="text/javascript" src="Script/Dsa/init.js"></script>
+<script type="text/javascript" src="Script/Dsa/login.js"></script>
+<script type="text/javascript" src="Script/Dsa/benvenuto.js"></script>
+<script type="text/javascript" src="Script/Dsa/materialeDaScaricare.js"></script>
+<script type="text/javascript" src="Script/Dsa/rimaniAggiornato.js"></script>
+<script type="text/javascript" src="Script/Dsa/chiSiamo.js"></script>
+<script type="text/javascript" src="Script/Dsa/visualizzaArticoli.js"></script>
+<script type="text/javascript" src="Script/Dsa/visualizzaDomandeFrequenti.js"></script>
+<script type="text/javascript" src="Script/Dsa/visualizzaNews.js"></script>
+<script type="text/javascript" src="Script/Dsa/obiettivi.js"></script>
+<script type="text/javascript" src="Script/Dsa/cosaDsa.js"></script>
+<script type="text/javascript" src="Script/Dsa/comeCollaborare.js"></script>
+<script type="text/javascript" src="Script/Dsa/linkAmici.js"></script>
+<script type="text/javascript" src="Script/Dsa/comeNasceIdea.js"></script>
+<script type="text/javascript" src="Script/ckeditor.js"></script>
+
+
+<link rel="stylesheet" href="Stili/dsa.theme.standard.css" type="text/css"/>
+<link rel="stylesheet" href="Stili/dsa.theme.buttons.css" type="text/css"/>
+
+    </head>
+<body> 
+<table class="tableMain">
+<tr id="rigaTestata">
+     <td>    
+        <img src="Images/LogoReteGenitoriDsa.png" id="ImgLogo" height="160" width="200" alt=""/>  
+     </td>
+     <td>
+        <div id="divMainBenvenuto" class="editable">
+        </div>
+     </td>
+     
+     <td style="width:20%">
+	<div align="right">
+	   <img id="imgHourglass" src="Images/hourglass2.gif" class="hourglass" alt=""/>
+        <img src="Images/stock_keyring.png" id="btLogin" alt="" style="cursor:pointer"/>&nbsp;
+        <img src="Images/TitoloRete.png" class="titolo" alt=""/></div>  
+	<div id="divLoginMainBox" > </div>
+     </td>
+</tr>
+</table>
+<table class="tableMain">
+
+<tr>
+<td colspan="3" align="center" width="100%"> 
+	<p align="center" class="cartelloBig"> 
+		    <label id="lbTitoloPaginaMain"> </label> 
+	    </p>
+ </td>
+ </tr>
+
+<tr>
+  <td valign="top">
+       <div id="divMainLinkSx">
+       	<h3 class="BluLabel" >Informazioni Generali</h3>
+			<ul class="scelta">
+	     	   <li><a href="#" id="btChiSiamo"> Chi Siamo </a></li>
+	     	   <li><a href="#" id="btCheCosaDsa"> Che cosa è un DSA? </a></li>
+	     	   <li><a href="#" id="btComeNasceIdea"> Come Nasce l'Idea </a></li>
+	     	   <li><a href="#" id="btObiettivi"> Quali sono gli obiettivi </a></li>
+	     	</ul>
+          <h3 class="BluLabel">Notizie della Rete</h3>
+	       <ul class="scelta">
+               <li><a href="#" id="btNews"> News </a></li>
+               <li style="display:none;"><a href="#" id="btArticoli"> Articoli </a></li>
+	     	   <li><a href="#" id="btComeCollaborare"> Come Collaborare </a></li>
+               <li><a href="#" id="btLinkAmici"> Link Amici </a></li>
+               <li><a href="#" id="btDomandeFrequenti"> Domande Frequenti </a></li>
+	     	</ul>
+
+
+        <table>
+            <tr>
+                <td>
+                    <h3 class="BluLabel">Materiale da Scaricare</h3>
+                </td>
+                <td>
+                    <input id="btZoomDocumenti" type="button" class="zoomin"/>
+                </td>
+            </tr>
+        </table>
+			
+    	</div>
+	<div align="center">
+        <iframe id="divDocumenti" frameborder="0" style="border: thin solid #0000FF">
+        </iframe>
+    </div>
+    
+  </td>
+
+  <td valign="top" width="100%">
+        <iframe id="ifArticoli" src="Contenuti/Articoli.htm" style="display:none; background-color:White;">
+        
+        </iframe>
+    	<div id="divPaginaMain" class="editable"  style="display:none">
+
+    	</div>
+  </td>
+
+  <td valign="top">
+       	<div align="center">
+  		    <a>
+		     <img  id="imgLocandina" class="imgLocandina"  src="" alt="Locandina del mese"/></a>
+		    </a>
+			<input  type="button" class="bluButton" id="idElencoIncontri" value="Calendario Incontri" />
+		  	</div>
+		<p> </p>
+		<div align="center">
+			<input type="button" class="PhoneButton" id="idPhoneButton" value="NPI Provincia Cuneo"/>
+  		</div>
+		<p> </p>
+
+        <div align="center">
+            <input type="button"  id="btRimaniAggiornato" class="emailButton " value="Rimani Aggiornato"/>
+        </div>
+
+		<p> </p>
+		<div id="divBacheca"  align="center">
+            <img id="imglbBacheca" src="../ReteGenitoriDSA/Images/New1.jpg"/>
+            <label id="lbBacheca"  class="newLabel">BACHECA</label>
+			<a>
+			<img id="imgBacheca" class="imgLocandina" src="" alt="Bacheca del mese"/></a>
+		</div>   
+    </td>
+</tr>
+<tr class="piedePagina">
+	<td>
+		<div id="divMainTranslator">
+		<div id="divTraslator">
+			<table>
+			<tr>
+				<td>
+					<script type="text/javascript">					    var dir = 'it';</script>
+					<script type="text/javascript" src= "http://text-to-speech.imtranslator.net/TTS/banner.js"></script>
+					<noscript><a href="http://www.imtranslator.com/" target="_blank">ImTranslator.com</a></noscript><br/>
+				</td>
+				<td >
+					<p class="contatti">Seleziona il testo che vuoi ascoltare e clicca sull'immagine sopra </p>
+				</td>
+			</tr>
+
+			</table>
+			</div>
+		</div>
+
+	</td>
+	<td width="100%">
+		<!-- BEGIN: FOOTER -->
+		 <div id="ja-footerwrap">
+
+			 <div id="ja-footer" class="clearfix">
+
+				<table>
+				<tr>
+				   <td>
+						<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/2.5/it/">
+						<img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-nc-sa/2.5/it/88x31.png" />
+						</a>
+					</td>
+					<td class="contatti">
+						<span xmlns:dc="http://purl.org/dc/elements/1.1/" href="http://purl.org/dc/dcmitype/InteractiveResource" property="dc:title" rel="dc:type"> Sito della Rete Genitori DSA</span> by
+						<a xmlns:cc="http://creativecommons.org/ns#" href="http://www.retegenitoridsa.it" property="cc:attributionName" rel="cc:attributionURL">Rete Genitori DSA</a> is licensed under a
+						<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/2.5/it/">Creative Commons Attribuzione-Non commerciale-Condividi allo stesso modo 2.5 Italia License</a> Based on a work at
+						<a xmlns:dc="http://purl.org/dc/elements/1.1/" href="http://www.retegenitoridsa.it" rel="dc:source">www.retegenitoridsa.it</a>.
+					</td>
+					</tr>
+				</table>
+		</div>
+	</td>
+	<td align="center">
+		  <!-- Inizio Codice Shinystat -->
+					<script type="text/javascript" language="JavaScript" src="http://codice.shinystat.com/cgi-bin/getcod.cgi?USER=retegenitoridsa"></script>
+					<noscript>
+					<a href="http://www.shinystat.com/it" target="_top">
+					<img src="http://www.shinystat.com/cgi-bin/shinystat.cgi?USER=retegenitoridsa" alt="Utenti connessi" border="0"></a>
+					</noscript>
+
+			<!-- Fine Codice Shinystat -->
+	</td>
+
+
+</tr>
+
+</table>
+
+<div class="Popup">
+		<label class="articolo"> Questo disegno è stato fatto da ARIANNA 11 anni che ha collaborato con la Rete dei Genitori DSA</label>
+</div>
+    
+
+</body>
+</html>

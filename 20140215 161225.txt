@@ -1,0 +1,28 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+ReteGenitoriDSA.WebServices
+</name>
+</assembly>
+<members>
+<member name="P:ReteGenitoriDSA.WebServices.My.Resources.Resources.ResourceManager">
+	<summary>
+  Restituisce l'istanza di ResourceManager nella cache utilizzata da questa classe.
+</summary>
+</member><member name="P:ReteGenitoriDSA.WebServices.My.Resources.Resources.Culture">
+	<summary>
+  Esegue l'override della proprietà CurrentUICulture del thread corrente per tutte le
+  ricerche di risorse eseguite utilizzando questa classe di risorse fortemente tipizzata.
+</summary>
+</member><member name="P:ReteGenitoriDSA.WebServices.My.Resources.Resources.ffcba43abc9140c78209c8b6e472f5f7">
+	<summary>
+  Cerca una stringa localizzata simile a nimda67.
+</summary>
+</member><member name="T:ReteGenitoriDSA.WebServices.My.Resources.Resources">
+	<summary>
+  Classe di risorse fortemente tipizzata per la ricerca di stringhe localizzate e così via.
+</summary>
+</member>
+</members>
+</doc>

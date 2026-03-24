@@ -1,0 +1,245 @@
+body {
+	margin-top: 5px;
+	margin-right: 10px;
+	margin-bottom: 5px;
+	margin-left: 10px;	
+}
+
+#ifArticoli 
+{
+    height:660px;
+    width:100%;
+    border: 0px solid black;
+    overflow:auto;
+}
+
+#rigaTestata 
+{
+	background-color: #6495ED;
+	text-decoration: none;
+	font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 12px;
+	font-family: Verdana, Tahoma;
+	color:blue;
+}
+
+.tableMain{
+	border: 1px solid darkblue;
+	background-color: #CCCCFF;
+}
+
+
+/* LOGIN */
+#btLogin 
+{
+   position:absolute;
+        top: 30px;
+	  right: 20px;
+	  z-index:1000;
+}
+
+.tblLogin{
+	text-decoration: none;
+	font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 12px;
+	font-family: Verdana, Tahoma;
+	background-color: #6495ED;
+	border: 1px solid darkblue;
+	z-index:1200;
+}
+
+#divLoginMainBox{ 
+	background-color: #6495ED; 
+	position:absolute;   
+	z-index:1200;   
+	top: 40px;
+
+}	
+	
+.titolo {
+	position:absolute;   
+	right:35px;   
+	top: 30px;
+    height: 176px;
+    width: 178px;
+}
+
+/* COLONNA DX */
+
+#imgLocandina {
+	width: 180px;
+	height:210px; 
+	border: 1px solid darkblue;
+	background-color: #6495ED;
+	position:relative; 
+	top:-10px;
+}
+   
+#imgBacheca {
+	width: 180px;
+	height:210px; 
+	border: 1px solid darkblue;
+	background-color: #6495ED;
+	position:relative; 
+}
+ 
+
+/*PARTE CENTRALE */	
+	
+#divBenvenuto {  
+	padding:0;
+	margin:0;
+	text-decoration: none;
+	font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 12px;
+	font-family: Verdana, Tahoma;
+	border: 1px solid darkblue;
+}
+
+#idBenvenuto 
+{
+	font-size: 26px;
+}
+
+#divBenvenuto table{  
+	padding:0;
+	margin:0;
+}
+
+.articolo {
+	text-decoration: none;
+	font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 12px;
+	font-family: Verdana, Tahoma;
+	color:blue;
+} 
+
+
+#divPaginaMain 
+{
+	height: 660px;
+	overflow: auto; 
+	text-decoration: none;
+	font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 12px;
+	font-family: Verdana, Tahoma;
+	color:blue;
+}
+.contatti {
+	font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 10px;
+	font-family: Verdana, Tahoma;
+	color: blue;
+}
+
+.cartelloBig {
+	background: #6495ED; 
+	font-family: Verdana, Tahoma;
+	font-size: 20px;
+	color: blue;
+	border: 1px solid darkblue;
+	width: auto;
+}
+
+
+.hourglass{
+	 background-color:transparent;
+}
+
+.piedePagina {
+    background-color: #6495ED; 
+	text-decoration: none;
+	font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 8px;
+	font-family: Verdana, Tahoma;
+	color: blue;     
+}
+
+.lbTitoloPaginaMain {
+	color: blue;
+}
+
+.littleChr {
+	font-style:normal;
+	font-variant: normal;
+	font-weight: normal;
+	font-size: 10px;
+	font-family: Verdana, Tahoma;
+	color: blue;
+}
+
+#ImgLogo
+{    
+	position:relative;   
+	z-index:1000;
+    left: 10px;
+    width: 230px;
+    height: 180px;
+}
+
+.Popup  
+{ 
+	width:320px;   
+	position:absolute;   
+	z-index:1200;   
+	left:150px;   
+	top: 200px;    
+	background-color: white;   
+	border: 1px solid blue;   
+	box-shadow:  5px  5px 15px blue,  -5px -5px 15px blue,  5px -5px 15px blue, -5px  5px 15px blue; 
+} 
+
+
+#divDocumenti
+{
+    height: 350px;
+    width: 300px;
+}
+
+.zoomDocumenti 
+{
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    width: 70% !important;
+    height: 80% !important;
+    background-color: White;
+    z-index: 2000;   
+}
+
+#btZoomDocumenti.zoomin 
+{
+    width:40px;
+    height:40px;
+    border: 0px;
+    background: url("../Images/buttons/Zoom-In-icon.png") no-repeat 0 0;
+    cursor: pointer;
+}
+
+#btZoomDocumenti.zoomout 
+{
+    position:absolute;
+    z-index: 2001;   
+    top:15%;
+    left: 70%;
+    width:40px;
+    height:40px;
+    border: 0px;
+    background: url("../Images/buttons/Zoom-Out-icon.png") no-repeat 0 0;
+    cursor: pointer;
+}
+

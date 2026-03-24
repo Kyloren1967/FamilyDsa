@@ -1,0 +1,21 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="My" GeneratedClassName="MySettings" UseMySettingsClassName="true">
+  <Profiles />
+  <Settings>
+    <Setting Name="PercorsoContenutiDinamici" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">E:\Sviluppo\NoProfit\ReteGenitoriDSA\ReteGenitoriDSA.WebServices\Contenuti\Dinamici\</Value>
+    </Setting>
+    <Setting Name="PercorsoLocandine" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">E:\Sviluppo\NoProfit\ReteGenitoriDSA\ReteGenitoriDSA.WebSite\Images\Locandine\</Value>
+    </Setting>
+    <Setting Name="PercorsoBacheca" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">E:\Sviluppo\NoProfit\ReteGenitoriDSA\ReteGenitoriDSA.WebSite\Images\Bacheca\</Value>
+    </Setting>
+    <Setting Name="PercorsoLocandinePdf" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">E:\Sviluppo\NoProfit\ReteGenitoriDSA\ReteGenitoriDSA.WebSite\Documenti\HomePage\Locandine</Value>
+    </Setting>
+    <Setting Name="PercorsoBachecaPdf" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">E:\Sviluppo\NoProfit\ReteGenitoriDSA\ReteGenitoriDSA.WebSite\Documenti\HomePage\Bacheca</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
